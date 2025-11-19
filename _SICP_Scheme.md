@@ -3,7 +3,8 @@ ______
 
 Схема сделана для участников проекта. Изначально она создавалась с целью отслеживания покрытия тестами, но так же она и отображает пользовательские пути в приложении.
 
-<img width="6461" height="6359" alt="Pasted image" src="https://github.com/user-attachments/assets/643a172b-07d5-4542-b984-a47f93af8382" />
+<img width="6461" height="6359" alt="Pasted image" src="https://github.com/user-attachments/assets/643a172b-07d5-4542-b984-a47f93af8382" 
+width="800" />
 
 ____
 Пояснения по стикерам на схеме:
