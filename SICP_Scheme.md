@@ -3,10 +3,7 @@ ______
 
 Схема сделана для участников проекта. Изначально она создавалась с целью отслеживания покрытия тестами, но так же она и отображает пользовательские пути в приложении.
 
-<img width="7683" height="7530" alt="Pasted image" src="https://github.com/user-attachments/assets/69c553f3-c443-4421-af87-b24fdcdd3282" 
-     alt="sicp scheme 1.1"
-     width="800"
-     height="800" />
+<img width="800" height="800" alt="sicp scheme v 1.1" src="https://github.com/user-attachments/assets/69c553f3-c443-4421-af87-b24fdcdd3282" />
 
 ____
 Пояснения по стикерам на схеме:
